@@ -30,7 +30,7 @@
         I build <b>intelligent NLP systems for the Arabic language</b> — fine-tuning Transformers models and deploying them into production environments.
       </p>
       <p>
-        My work spans the full pipeline: from data collection and preprocessing, to model training, evaluation, and API deployment with FastAPI. I also work with Computer Vision and Embedded Systems — giving me a full-stack AI perspective.
+        My work spans the full pipeline: from data collection and preprocessing, to model training, evaluation. I also work with Computer Vision and Embedded Systems — giving me a full-stack AI perspective.
       </p>
       <p>
         Beyond engineering, I mentor young makers in Robotics and create tech content that simplifies AI for a wider audience.
