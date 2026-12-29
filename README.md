@@ -1,23 +1,17 @@
 <div align="center">
   <br>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&height=80&duration=4000&pause=1000&color=FFA500&center=true&vCenter=true&width=850&lines=Hi+there!+I'm+Dalia+%F0%9F%91%8B;AI+%2F+NLP+Engineer;Arabic+NLP+%26+Transformer+Models;Robotics+Mentor+%7C+Tech+Content+Creator" alt="Typing SVG" />
+  <a href="https://daliaalkilani.github.io/dalia-alkilani-resume">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&height=75&duration=4000&pause=1000&color=FFA500&center=true&vCenter=true&width=850&lines=Hi+there!+I'm+Dalia+Alkilani+%F0%9F%91%8B;AI+%2F+NLP+Engineer;Robotics+%26+Embedded+Systems;Frontend+Developer+(Next.js+%2F+React)" alt="Typing SVG" />
   </a>
-  <br><br>
+  <br>
 
   <p align="center">
-    <a href="https://www.linkedin.com/in/dalia-al-kilani/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://www.instagram.com/dalia.alkilani/">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-    </a>
-    <a href="mailto:Daliaalkelani@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-
+    📄 <a href="https://daliaalkilani.github.io/dalia-alkilani-resume"><b>Resume</b></a> &nbsp;•&nbsp;
+    🌐 <a href="https://technoenjaz.com/"><b>Techno Enjaz</b></a> &nbsp;•&nbsp;
+    💼 <a href="https://www.linkedin.com/in/dalia-al-kilani/"><b>LinkedIn</b></a> &nbsp;•&nbsp;
+    📸 <a href="https://www.instagram.com/dalia.alkilani/"><b>Instagram</b></a> &nbsp;•&nbsp;
+    ✉️ <a href="mailto:daliaalkelani@gmail.com"><b>Email</b></a>
   </p>
-
 </div>
 
 <br>
@@ -27,21 +21,21 @@
     <td width="60%" valign="top">
       <h2>🚀 About Me</h2>
       <p>
-        I build <b>intelligent NLP systems for the Arabic language</b> — fine-tuning Transformers models and deploying them into production environments.
+        Computer Engineer specializing in <b>Arabic AI &amp; NLP</b>, with hands-on experience in <b>robotics education</b>, <b>embedded systems</b>, and <b>frontend web development</b>.
       </p>
       <p>
-        My work spans the full pipeline: from data collection and preprocessing, to model training, evaluation. I also work with Computer Vision and Embedded Systems — giving me a full-stack AI perspective.
+        My work spans the full engineering pipeline—from dataset curation and transformer fine-tuning (<code>AraBERTv2</code>, <code>MARBERT</code>) to real-time computer vision, Arduino/ESP32 hardware integration, and production <code>Next.js</code> / <code>React</code> web applications.
       </p>
       <p>
-        Beyond engineering, I mentor young makers in Robotics and create tech content that simplifies AI for a wider audience.
+        Beyond engineering, I have taught robotics and electronics to <b>600+ students</b> and create tech content that simplifies AI and interactive systems for a wider audience.
       </p>
       <br>
       <b>🔭 Currently Focusing On:</b>
       <ul>
-        <li>🧠 Arabic NLP & Transformer Models (AraBERT, MARBERT)</li>
-        <li>🤖 Computer Vision & Real-time AI Systems</li>
-        <li>🦾 Robotics Mentoring & Embedded Systems</li>
-        <li>🎨 AI Content Creation & Generative AI</li>
+        <li>🧠 Arabic NLP &amp; Transformer Models (<code>AraBERTv2</code>, <code>MARBERT</code>)</li>
+        <li>🤖 Computer Vision &amp; Real-Time AI Systems (<code>MediaPipe</code>, <code>OpenCV</code>)</li>
+        <li>🦾 Robotics Education &amp; Embedded Systems (<code>Arduino</code>, <code>ESP32</code>)</li>
+        <li>⚛️ Interactive Web &amp; 3D/WebGL Experiences (<code>Next.js</code>, <code>Three.js</code>)</li>
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
@@ -56,19 +50,56 @@
 
 ---
 
-## 🏆 Highlights
+## 🛠️ Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://technoenjaz.com/">Techno Enjaz — Corporate Platform</a></h3>
+      <p>Bilingual, Arabic-first engineering platform built with <code>Next.js 15</code>, <code>React 19</code>, and <code>TypeScript</code> on Cloudflare Workers &amp; D1, featuring 3D/WebGL visuals, interactive flipbook library, and 77+ documented projects.</p>
+      <kbd>Next.js</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>WebGL</kbd> <kbd>Cloudflare D1</kbd>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/Daliaalkilani/Arabic-Nlp-University-Routing">Arabic University Inquiry &amp; QA System</a></h3>
+      <p>End-to-end Arabic NLP classification &amp; QA pipeline achieving <b>92.71% accuracy</b> using fine-tuned <code>AraBERTv2</code> on a custom 2,000-sample MSA &amp; Syrian dialect dataset (Optuna + 5-fold CV), deployed with <code>React</code> &amp; <code>Flask</code>.</p>
+      <kbd>AraBERTv2</kbd> <kbd>PyTorch</kbd> <kbd>Hugging Face</kbd> <kbd>React</kbd> <kbd>Flask</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤟 <a href="https://github.com/Daliaalkilani/Sign-Language-Translator">Bidirectional Arabic Sign Language Translator</a></h3>
+      <p>Real-time 50-class Arabic sign language translator built with <code>MediaPipe</code> &amp; <code>OpenCV</code>, using Random Forest and Decision Tree classifiers to achieve <b>98% accuracy</b> with speech/text integration.</p>
+      <kbd>Python</kbd> <kbd>MediaPipe</kbd> <kbd>OpenCV</kbd> <kbd>Scikit-learn</kbd>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✈️ <a href="https://github.com/Daliaalkilani/HAMA-GTA">Hama Sky (سماء حماة) — 3D Flight Sim</a></h3>
+      <p>Offline 3D flight simulation over real OpenStreetMap terrain of Hama, Syria, controlled physically by tilting an <code>MPU-6050</code> gyroscope wired to an <code>Arduino Uno</code> via the Web Serial API.</p>
+      <kbd>Three.js</kbd> <kbd>Arduino Uno</kbd> <kbd>MPU-6050</kbd> <kbd>Web Serial</kbd>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+---
+
+## 💼 Experience & 🎓 Education
+
+- **Robotics & Electronics Teacher** @ *Al-Manara Model Schools* *(Oct 2026 – Present)* — Delivered 80 hands-on sessions (60 hours) in robotics, electronics, and Arduino to **600+ students** (KG through Grade 8).
+- **Online Mentor** @ *Fathee The Robot* *(Jan 2026 – Feb 2026)* — Mentored teenagers in robotics fundamentals, competition prep, and hardware/firmware troubleshooting.
+- **Robotics Coach** @ *Sanad Youth Organization* *(Oct 2024 – Nov 2024)* — Coached embedded systems design, Arduino sensor integration, and competition readiness.
+- **B.Sc. in Computer Engineering (Computer Science)** @ *Al-Wataniya Private University* *(2021 – 2026)* — GPA: **82.20% (3.11 / 4.0)**.
+
+---
+
+## 🏆 Honors & Awards
 
 <div align="center">
   <table>
     <tr>
-      <td align="center">🏅</td>
-      <td><b>Honorable Mention</b> — ICPC Africa & Arab Girls Contest</td>
-      <td><i>Jul 2023</i></td>
-    </tr>
-    <tr>
       <td align="center">🥉</td>
-      <td><b>3rd Place</b> — RFG Youth Robotics Competition</td>
-      <td><i>Dec 2023</i></td>
+      <td><b>3rd Place</b> — Startup Weekend Hama</td>
+      <td><i>Jan 2026</i></td>
     </tr>
     <tr>
       <td align="center">🥈</td>
@@ -77,8 +108,13 @@
     </tr>
     <tr>
       <td align="center">🥉</td>
-      <td><b>3rd Place</b> — Startup Weekend Hama</td>
-      <td><i>Jan 2026</i></td>
+      <td><b>3rd Place</b> — RFG Youth Robotics Competition</td>
+      <td><i>Dec 2023</i></td>
+    </tr>
+    <tr>
+      <td align="center">🏅</td>
+      <td><b>Honorable Mention</b> — ICPC Africa &amp; Arab Girls Contest</td>
+      <td><i>Jul 2023</i></td>
     </tr>
   </table>
 </div>
@@ -87,51 +123,15 @@
 
 ---
 
----
-
 ## 💻 Tech Stack
 
-<div align="center">
-
-<h4>🧠 AI / NLP / Machine Learning</h4>
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MediaPipe-00C7B7?style=flat&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-</p>
-
-<h4>🛠 Programming, Web & Deployment</h4>
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white"/>
-</p>
-
-<h4>⚙️ Robotics, Hardware & Tools</h4>
-<p>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=flat&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white"/>
-</p>
-
-</div>
+| Category | Technologies |
+| :--- | :--- |
+| **AI / NLP & Vision** | <kbd>Python</kbd> <kbd>PyTorch</kbd> <kbd>Hugging Face Transformers</kbd> <kbd>Scikit-learn</kbd> <kbd>OpenCV</kbd> <kbd>MediaPipe</kbd> <kbd>NumPy</kbd> <kbd>Pandas</kbd> |
+| **Frontend & Web** | <kbd>TypeScript</kbd> <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>JavaScript</kbd> <kbd>Tailwind CSS</kbd> <kbd>Bootstrap</kbd> <kbd>HTML5</kbd> <kbd>CSS3</kbd> <kbd>Three.js</kbd> |
+| **Backend & Databases** | <kbd>Flask</kbd> <kbd>FastAPI</kbd> <kbd>PHP</kbd> <kbd>SQLite</kbd> <kbd>MySQL</kbd> <kbd>Cloudflare D1</kbd> |
+| **Robotics & Embedded** | <kbd>Arduino</kbd> <kbd>ESP32</kbd> <kbd>C++</kbd> <kbd>MPU-6050</kbd> <kbd>Sensor Integration</kbd> |
+| **Tools & Workflow** | <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Google Colab</kbd> <kbd>Jira</kbd> <kbd>VS Code</kbd> |
 
 <br>
 
@@ -146,8 +146,6 @@
 </div>
 
 <br>
-
----
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer&animation=twinkling" width="100%"/>
