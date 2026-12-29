@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   <br>
   <a href="https://daliaalkilani.github.io/dalia-alkilani-resume">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&height=75&duration=4000&pause=1000&color=FFA500&center=true&vCenter=true&width=850&lines=Hi+there!+I'm+Dalia+Alkilani+%F0%9F%91%8B;AI+%2F+NLP+Engineer;Robotics+%26+Embedded+Systems;Frontend+Developer+(Next.js+%2F+React)" alt="Typing SVG" />
@@ -98,7 +98,7 @@
     <tr>
       <td align="center">🥉</td>
       <td><b>3rd Place</b> — Startup Weekend Hama</td>
-      <td><i>Jan 2026</i></td>
+      <td><i>May 2026</i></td>
     </tr>
     <tr>
       <td align="center">🥈</td>
@@ -149,3 +149,4 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer&animation=twinkling" width="100%"/>
 </div>
+
