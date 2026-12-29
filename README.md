@@ -7,7 +7,6 @@
 
   <p align="center">
     📄 <a href="https://daliaalkilani.github.io/dalia-alkilani-resume"><b>Resume</b></a> &nbsp;•&nbsp;
-    🌐 <a href="https://technoenjaz.com/"><b>Techno Enjaz</b></a> &nbsp;•&nbsp;
     💼 <a href="https://www.linkedin.com/in/dalia-al-kilani/"><b>LinkedIn</b></a> &nbsp;•&nbsp;
     📸 <a href="https://www.instagram.com/dalia.alkilani/"><b>Instagram</b></a> &nbsp;•&nbsp;
     ✉️ <a href="mailto:daliaalkelani@gmail.com"><b>Email</b></a>
